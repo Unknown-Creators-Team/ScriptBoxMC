@@ -18,8 +18,8 @@ importers:
         specifier: 2.5.0-beta.1.26.71-stable
         version: 2.5.0-beta.1.26.71-stable(@minecraft/common@1.2.0)(@minecraft/server@2.13.0-beta.1.26.71-stable(@minecraft/common@1.2.0)(@minecraft/vanilla-data@1.26.2))
       '@nano191225/scriptup':
-        specifier: ^1.6.1
-        version: 1.6.1(typescript@7.1.2)(unrun@0.2.39)
+        specifier: ^1.6.2
+        version: 1.6.2(typescript@7.1.2)(unrun@0.2.39)
       mc-chalk:
         specifier: ^1.0.2
         version: 1.0.2
@@ -201,8 +201,8 @@ packages:
   '@minecraft/vanilla-data@1.26.2':
     resolution: {integrity: sha512-nxACCFgbcE9D5Z5vRnl/AtJljat7yC4vKzZ/t87iHqdersZlDhBzUnfBDH4d1F6Le5vgdSEUIJwUJxKR+Yc3+w==}
 
-  '@nano191225/scriptup@1.6.1':
-    resolution: {integrity: sha512-q/C3p9W92J6BplANHigCQhN67BWo0+3skoHpCSn6SxYtESWEwpnIuE4QEjsZ+Mc5T1DjUtWnB59b866KR700Ig==}
+  '@nano191225/scriptup@1.6.2':
+    resolution: {integrity: sha512-GSLq2NduL4l8i/S7e4uJJ6RpTXWDm3pA627I4TSWoqeqXebMTKJOTP4HN1izSujUABYbFDC/MaxCgc0DwOCT9g==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -967,7 +967,7 @@ snapshots:
 
   '@minecraft/vanilla-data@1.26.2': {}
 
-  '@nano191225/scriptup@1.6.1(typescript@7.1.2)(unrun@0.2.39)':
+  '@nano191225/scriptup@1.6.2(typescript@7.1.2)(unrun@0.2.39)':
     dependencies:
       '@antfu/ni': 30.7.0
       '@inquirer/prompts': 10.0.3
